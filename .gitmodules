@@ -1,0 +1,9 @@
+[submodule "apps/parent"]
+	path = apps/parent
+	url = https://github.com/bilal-dataphone/parent.git
+[submodule "apps/reports"]
+	path = apps/reports
+	url = https://github.com/bilal-dataphone/portal-app-reports.git
+[submodule "apps/settings"]
+	path = apps/settings
+	url = https://github.com/bilal-dataphone/portal-app-management.git
